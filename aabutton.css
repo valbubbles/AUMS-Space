@@ -1,0 +1,90 @@
+button {
+	font-family: verdana;
+	font-weight: bold;
+	font-size: 11px;
+	text-align: center;
+	color: #1B4769;
+	
+	width: 100px;
+	padding: 7px 8px 7px 32px;
+	border: 1px solid #1B4769;
+	border-radius: 7px;
+	margin-top: 10px;
+	background-position: 8px;
+	background-repeat: no-repeat;
+}
+
+button.login {
+	background-image: url(imej/signin.png);
+    background-size: 20px 20px;
+}
+
+button.signup {
+	background-image: url(imej/signup.png);
+    background-size: 20px 20px;
+}
+
+button.hantar {
+	background-image: url(imej/signup.png);
+    background-size: 20px 20px;
+}
+
+button.batal {
+	background-image: url(imej/delete.png);
+    background-size: 20px 20px;
+}
+
+button.import {
+	background-image: url(imej/import.png);
+    background-size: 20px 20px;
+}
+
+button.tambah {
+	background-image: url(imej/add.png);
+    background-size: 20px 20px;
+}
+
+button.update {
+	background-image: url(imej/update.png);
+    background-size: 20px 20px;
+}
+
+button.merah {
+	background-image: url(imej/red.png);
+    background-size: 20px 20px;
+}
+
+button.biru {
+	background-image: url(imej/blue.png);
+    background-size: 20px 20px;
+}
+
+button.hijau {
+	background-image: url(imej/green.png);
+    background-size: 20px 20px;
+}
+
+button.hitam {
+	background-image: url(imej/black.png);
+    background-size: 20px 20px;
+}
+
+button.cetak {
+	background-image: url(imej/printer.png);
+    background-size: 20px 20px;
+}
+
+button.papar {
+	background-image: url(imej/monitor.png);
+    background-size: 20px 20px;
+}
+
+button.cari {
+	background-image: url(imej/search.png);
+    background-size: 20px 20px;
+}
+
+button.sah {
+	background-image: url(imej/sah.png);
+    background-size: 20px 20px;
+}
